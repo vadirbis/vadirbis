@@ -118,36 +118,35 @@
 
 ---
 
-## 🛠 Дополнительные технологии
+🛠 Дополнительные технологии
 
 Технологии и инструменты, с которыми работаю в рамках учебных проектов.
 
-<div align="center">
-
-**Python**
+Python
 
 <img src="https://skillicons.dev/icons?i=python" height="42" />
 
-**Flask**
+Flask
 
 <img src="https://skillicons.dev/icons?i=flask" height="42" />
 
-**HTML · CSS · JavaScript**
+HTML · CSS · JavaScript
 
 <img src="https://skillicons.dev/icons?i=html,css,js" height="42" />
 
-**Git · GitHub**
+GitLab · Git Bash
 
-<img src="https://skillicons.dev/icons?i=git,github" height="42" />
+<img src="https://skillicons.dev/icons?i=gitlab,bash" height="42" />
 
-</div>
+Python: OOP, procedural and functional programming, algorithms, multiprocessing, asyncio.
 
-- **Python:** OOP, procedural and functional programming, algorithms, multiprocessing, asyncio.
-- **Backend:** Flask, REST API, MVC, layered architecture, Dependency Injection, Repository Pattern.
-- **Web:** HTML, CSS, JavaScript, JSON.
-- **Command-line Tools:** `curl` · `find` · `awk` · `sed` · `grep` · `sort` · `head` · `wc` · `bc`
+Backend: Flask, REST API, MVC, layered architecture, Dependency Injection, Repository Pattern.
 
----
+Web: HTML, CSS, JavaScript, JSON.
+
+Version Control: GitLab, Git Bash.
+
+Command-line Tools: curl · find · awk · sed · grep · sort · head · wc · bc
 
 ## 🚀 Сейчас изучаю
 
