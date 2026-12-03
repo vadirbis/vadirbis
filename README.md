@@ -1,6 +1,6 @@
-Привет! Я Вадим 👋
+👋 Привет! Я Вадим
 
-Linux System Administration
+🐧 Linux System Administration
 
 Изучаю системное администрирование Linux в Школе 21.
 
@@ -8,7 +8,7 @@ Linux System Administration
 
 Использую GitHub для документирования обучения, лабораторных работ и практических проектов.
 
-О себе
+🧑‍💻 Обо мне
 
 🎓 Обучаюсь в Школе 21
 
@@ -16,8 +16,8 @@ Linux System Administration
 
 🛠️ Изучаю технологии на практике
 
-🎮 Инди-разработчик, Studio Irbis
+🎮 Инди-разработчик — Studio Irbis
 
-Контакты
+📫 Контакты
 
 Telegram: @vadirbis
