@@ -4,11 +4,9 @@
 
 Изучаю системное администрирование Linux в **Школе 21**.
 
-Интересуюсь устройством Linux-систем, администрированием серверов, сетевыми технологиями, мониторингом, базами данных и автоматизацией.
+Интересуюсь устройством Linux-систем, администрированием серверов, сетевыми технологиями, мониторингом, базами данных, автоматизацией и разработкой.
 
-Использую GitHub для хранения учебных проектов, лабораторных работ и результатов практических заданий.
 
----
 
 ## 🧑‍💻 Обо мне
 
@@ -17,8 +15,9 @@
 - 🛠️ Практикуюсь в настройке и администрировании Linux-серверов
 - 🌐 Изучаю сетевые технологии и настройку сетевой инфраструктуры
 - 📊 Осваиваю инструменты мониторинга и анализа систем
-- 🗄️ Работаю с **PostgreSQL** и изучаю **SQL**
+- 🗄️ Работаю с **PostgreSQL** 
 - 🐍 Изучаю программирование на **Python**
+- 🌐 Практикуюсь в разработке веб-приложений на **Flask**
 - 🎮 Интересуюсь инди-разработкой — **Studio Irbis**
 
 ---
@@ -136,6 +135,14 @@
 - Matrix Operations
 - Dynamic Programming
 - Data Processing
+- Flask
+- Web Application Development
+- REST API
+- MVC Architecture
+- Layered Application Architecture
+- Dependency Injection
+- Repository Pattern
+- Minimax Algorithm
 
 ### ⚡ Concurrency & Asynchronous Programming
 
@@ -150,6 +157,14 @@
 - aiohttp
 - aiofiles
 
+### 🌐 Web Technologies
+
+- HTML
+- CSS
+- JavaScript
+- Flask Templates
+- JSON API
+
 ### 🔍 Утилиты и обработка текста
 
 - find, awk, sed, grep
@@ -158,18 +173,6 @@
 - curl
 - journalctl
 - stress
-
----
-
-## 🎯 Сейчас изучаю
-
-- Linux System Administration
-- Network Configuration and Troubleshooting
-- System Monitoring with Prometheus and Grafana
-- PostgreSQL Administration and SQL
-- Python Programming
-- Bash Automation
-- Concurrent and Asynchronous Programming
 
 ---
 
