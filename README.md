@@ -12,6 +12,8 @@
 
 Интересуюсь устройством Linux-систем, настройкой серверов, сетевой инфраструктурой, мониторингом и автоматизацией.
 
+---
+
 ## 🐧 Основной стек
 
 <div align="center">
@@ -118,53 +120,57 @@
 
 ---
 
-🛠 Дополнительные технологии
+## 🛠 Дополнительные технологии
 
 Технологии и инструменты, с которыми работаю в рамках учебных проектов.
 
-Python
+<div align="center">
+
+**Python**
 
 <img src="https://skillicons.dev/icons?i=python" height="42" />
 
-Flask
+**Flask**
 
 <img src="https://skillicons.dev/icons?i=flask" height="42" />
 
-HTML · CSS · JavaScript
+**HTML · CSS · JavaScript**
 
 <img src="https://skillicons.dev/icons?i=html,css,js" height="42" />
 
-GitLab · Git Bash
+**GitLab · Git Bash**
 
 <img src="https://skillicons.dev/icons?i=gitlab,bash" height="42" />
 
-Python: OOP, procedural and functional programming, algorithms, multiprocessing, asyncio.
+</div>
 
-Backend: Flask, REST API, MVC, layered architecture, Dependency Injection, Repository Pattern.
+- **Python:** OOP, procedural and functional programming, algorithms, multiprocessing, asyncio.
+- **Backend:** Flask, REST API, MVC, layered architecture, Dependency Injection, Repository Pattern.
+- **Web:** HTML, CSS, JavaScript, JSON.
+- **Version Control:** GitLab, Git Bash.
+- **Command-line Tools:** `curl` · `find` · `awk` · `sed` · `grep` · `sort` · `head` · `wc` · `bc`
 
-Web: HTML, CSS, JavaScript, JSON.
-
-Version Control: GitLab, Git Bash.
-
-Command-line Tools: curl · find · awk · sed · grep · sort · head · wc · bc
+---
 
 ## 🚀 Сейчас изучаю
 
 <div align="center">
 
-**Docker**
+**Docker & Containerization**
 
 <img src="https://skillicons.dev/icons?i=docker" height="48" />
 
-**GitLab CI/CD**
+`Docker Images` · `Containers` · `Volumes` · `Networks` · `Docker Compose`
 
-<img src="https://skillicons.dev/icons?i=gitlab" height="48" />
+<br/>
 
-`Containerization` · `Docker Images` · `Docker Containers` · `CI/CD Pipelines` · `Automation`
+**CI/CD & Automation**
+
+`Continuous Integration` · `Continuous Delivery` · `Build Pipelines` · `Automated Testing` · `Deployment Automation`
 
 </div>
 
-Продолжаю углублять знания Linux, развивать навыки администрирования серверов и работать над практическими проектами.
+Продолжаю углублять знания Linux, изучать инструменты контейнеризации и автоматизации процессов разработки.
 
 ---
 
