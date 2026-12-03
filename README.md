@@ -26,10 +26,12 @@
 ## 🛠️ Технологии и инструменты
 
 ### 🖥️ Операционные системы и виртуализация
+
 - Ubuntu Server 24.04 LTS
 - VirtualBox
 
 ### 🐧 Linux Administration
+
 - Linux CLI
 - Bash, Shell Scripting
 - APT
@@ -39,6 +41,7 @@
 - cron
 
 ### 🌐 Networking
+
 - TCP/IP, IPv4, Subnetting
 - DHCP, DNS, ICMP
 - Static Routing
@@ -48,6 +51,7 @@
 - TCP Port Forwarding
 
 ### 🔧 Сетевые инструменты
+
 - ip, ipcalc, Netplan
 - ping, traceroute, tcpdump
 - iperf3, nmap, netstat
@@ -55,11 +59,13 @@
 - isc-dhcp-server
 
 ### ⚙️ Сетевые и серверные службы
+
 - OpenSSH
 - Apache HTTP Server
 - Nginx
 
 ### 📊 Monitoring & Observability
+
 - Prometheus
 - Grafana
 - Node Exporter
@@ -69,12 +75,14 @@
 - Bash Script for Custom Metrics
 
 ### 📋 Анализ логов
+
 - GoAccess
 - Nginx Access Logs
 - AWK Log Parsing
 - Log Filtering & Sorting
 
 ### 💻 Мониторинг системы и файловые системы
+
 - top, htop, ps
 - df, du, ncdu
 - dmesg, system logs
@@ -85,6 +93,7 @@
 - MD5 Checksums
 
 ### 🗄️ Databases & SQL
+
 - PostgreSQL
 - SQL, PL/pgSQL
 - Relational Data Model
@@ -109,6 +118,7 @@
 - psql
 
 ### 🐍 Python
+
 - Python Fundamentals
 - Variables and Data Types
 - Conditional Statements and Loops
@@ -117,11 +127,31 @@
 - String Processing
 - File Handling
 - JSON Processing
+- Exception Handling
+- Object-Oriented Programming (OOP)
+- Procedural Programming
+- Functional Programming
+- Multiparadigm Programming
 - Basic Algorithms
 - Matrix Operations
 - Dynamic Programming
+- Data Processing
+
+### ⚡ Concurrency & Asynchronous Programming
+
+- Multiprocessing
+- Process Management
+- Inter-Process Communication (IPC)
+- Shared State and Queues
+- Asynchronous Programming
+- asyncio
+- async / await
+- Concurrent HTTP Requests
+- aiohttp
+- aiofiles
 
 ### 🔍 Утилиты и обработка текста
+
 - find, awk, sed, grep
 - sort, head, wc
 - md5sum, bc
@@ -139,6 +169,7 @@
 - PostgreSQL Administration and SQL
 - Python Programming
 - Bash Automation
+- Concurrent and Asynchronous Programming
 
 ---
 
