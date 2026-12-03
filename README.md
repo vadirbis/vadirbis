@@ -20,19 +20,59 @@
 
 🛠️ Технологии и инструменты
 
-В рамках обучения Linux Administration:
+Operating Systems & Virtualization
 
-OS: Ubuntu Server 24.04 LTS
+Ubuntu Server 24.04 LTS
 
-Virtualization: VirtualBox
+VirtualBox
 
-Administration: Linux CLI, Bash, APT, systemd, sudo
+Linux Administration
 
-Networking: TCP/IP, DHCP, DNS, Netplan, OpenSSH
+Linux CLI, Bash
 
-Monitoring: top, htop, ps, df, du, ncdu
+APT, systemd, systemctl
 
-Automation: cron
+Users, Groups & Permissions
+
+sudo, cron
+
+Networking
+
+TCP/IP, IPv4, Subnetting
+
+DHCP, DNS, ICMP
+
+Static Routing, IP Forwarding
+
+NAT (SNAT / DNAT)
+
+SSH Tunneling, TCP Port Forwarding
+
+Network Tools
+
+ip, ipcalc, Netplan
+
+ping, traceroute, tcpdump
+
+iperf3, nmap, netstat
+
+iptables, dhclient
+
+isc-dhcp-server
+
+Services
+
+OpenSSH
+
+Apache HTTP Server
+
+System Monitoring
+
+top, htop, ps
+
+df, du, ncdu
+
+dmesg, system logs
 
 📫 Контакты
 
