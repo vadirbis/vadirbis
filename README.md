@@ -14,9 +14,25 @@
 
 🐧 Основное направление — Linux System Administration
 
-🛠️ Изучаю технологии на практике
+🛠️ Изучаю системное администрирование на практике
 
 🎮 Инди-разработчик — Studio Irbis
+
+🛠️ Технологии и инструменты
+
+В рамках обучения Linux Administration:
+
+OS: Ubuntu Server 24.04 LTS
+
+Virtualization: VirtualBox
+
+Administration: Linux CLI, Bash, APT, systemd, sudo
+
+Networking: TCP/IP, DHCP, DNS, Netplan, OpenSSH
+
+Monitoring: top, htop, ps, df, du, ncdu
+
+Automation: cron
 
 📫 Контакты
 
