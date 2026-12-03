@@ -22,49 +22,101 @@
 
 ### Operating Systems
 
-<img src="https://skillicons.dev/icons?i=linux,ubuntu" />
+**Linux**
 
-**Ubuntu Server 24.04 LTS · VirtualBox · Linux CLI**
+<img src="https://skillicons.dev/icons?i=linux" height="48" />
+
+`Linux CLI` · `Processes` · `File System` · `Users & Groups` · `Permissions`
+
+**Ubuntu Server**
+
+<img src="https://skillicons.dev/icons?i=ubuntu" height="48" />
+
+`Ubuntu Server 24.04 LTS` · `APT` · `Package Management`
+
+**Virtualization**
+
+`VirtualBox` · `Virtual Machines` · `Virtual Networking`
+
+---
 
 ### Linux Administration
 
-<img src="https://skillicons.dev/icons?i=bash" />
+**Bash**
 
-`Bash` · `APT` · `systemd` · `Users & Groups` · `Permissions` · `sudo` · `cron`
+<img src="https://skillicons.dev/icons?i=bash" height="48" />
 
-### Networking
+`Shell Scripting` · `Automation` · `systemd` · `sudo` · `cron` · `Environment Variables`
 
-<img src="https://skillicons.dev/icons?i=linux" />
+---
 
-`TCP/IP` · `IPv4` · `Subnetting` · `DHCP` · `DNS` · `Routing` · `NAT` · `SSH`
+### Networking & Network Services
 
-### Network Tools
+**Network Fundamentals**
 
-`ip` · `ipcalc` · `Netplan` · `ping` · `traceroute` · `tcpdump` · `iperf3` · `nmap` · `iptables`
+`TCP/IP` · `IPv4` · `Subnetting` · `DHCP` · `DNS` · `ICMP` · `Static Routing` · `IP Forwarding` · `NAT` · `SSH Tunneling` · `TCP Port Forwarding`
 
-### Server Services
+**Network Tools**
 
-<img src="https://skillicons.dev/icons?i=nginx,apache" />
+`ip` · `ipcalc` · `Netplan` · `ping` · `traceroute` · `tcpdump` · `iperf3` · `nmap` · `netstat` · `iptables` · `dhclient`
 
-`OpenSSH` · `Nginx` · `Apache` · `DHCP Server`
+**OpenSSH**
+
+`SSH` · `Remote Access` · `SSH Authentication` · `Secure Connections`
+
+**Nginx**
+
+<img src="https://skillicons.dev/icons?i=nginx" height="48" />
+
+`Web Server` · `Reverse Proxy` · `HTTP` · `Access Logs`
+
+**Apache**
+
+<img src="https://skillicons.dev/icons?i=apache" height="48" />
+
+`Apache HTTP Server` · `Web Server Configuration`
+
+---
 
 ### Monitoring & Observability
 
-<img src="https://skillicons.dev/icons?i=prometheus,grafana" />
+**Prometheus**
 
-`Prometheus` · `Grafana` · `Node Exporter` · `PromQL` · `Recording Rules` · `Dashboards` · `Custom Metrics`
+<img src="https://skillicons.dev/icons?i=prometheus" height="48" />
+
+`Metrics Collection` · `PromQL` · `Recording Rules` · `Node Exporter` · `Custom Metrics`
+
+**Grafana**
+
+<img src="https://skillicons.dev/icons?i=grafana" height="48" />
+
+`Dashboards` · `Metrics Visualization` · `Monitoring`
+
+---
 
 ### Logs & System Analysis
 
+**Log Analysis**
+
 `GoAccess` · `Nginx Access Logs` · `journalctl` · `dmesg` · `AWK` · `grep` · `sed`
 
-`top` · `htop` · `ps` · `df` · `du` · `ncdu` · `CPU / RAM / Disk Analysis` · `MD5 Checksums`
+**System Monitoring**
 
-### Databases
+`top` · `htop` · `ps` · `df` · `du` · `ncdu`
 
-<img src="https://skillicons.dev/icons?i=postgresql" />
+**System Diagnostics**
 
-`PostgreSQL` · `SQL` · `PL/pgSQL` · `JOINs` · `CTE` · `Indexes` · `Views` · `Transactions` · `Triggers` · `EXPLAIN ANALYZE`
+`CPU / RAM / Disk Usage Analysis` · `Filesystem Analysis` · `System Information Collection` · `File Statistics` · `MD5 Checksums`
+
+---
+
+### Databases & SQL
+
+**PostgreSQL**
+
+<img src="https://skillicons.dev/icons?i=postgresql" height="48" />
+
+`SQL` · `PL/pgSQL` · `JOINs` · `Subqueries` · `CTE` · `Views` · `Indexes` · `Transactions` · `Triggers` · `EXPLAIN ANALYZE` · `Concurrency`
 
 </div>
 
@@ -72,18 +124,32 @@
 
 ## 🛠 Дополнительные технологии
 
-Также изучаю и применяю в учебных проектах:
+Технологии и инструменты, с которыми работаю в рамках учебных проектов.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,flask,html,css,js,git,docker" />
+**Python**
+
+<img src="https://skillicons.dev/icons?i=python" height="42" />
+
+**Flask**
+
+<img src="https://skillicons.dev/icons?i=flask" height="42" />
+
+**HTML · CSS · JavaScript**
+
+<img src="https://skillicons.dev/icons?i=html,css,js" height="42" />
+
+**Git · GitHub**
+
+<img src="https://skillicons.dev/icons?i=git,github" height="42" />
 
 </div>
 
 - **Python:** OOP, procedural and functional programming, algorithms, multiprocessing, asyncio.
 - **Backend:** Flask, REST API, MVC, layered architecture, Dependency Injection, Repository Pattern.
 - **Web:** HTML, CSS, JavaScript, JSON.
-- **Tools:** Git, GitHub, curl, find, awk, sed, grep, sort.
+- **Command-line Tools:** `curl` · `find` · `awk` · `sed` · `grep` · `sort` · `head` · `wc` · `bc`
 
 ---
 
@@ -91,9 +157,15 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=docker,gitlab" />
+**Docker**
 
-**Docker · Containerization · CI/CD · Automation**
+<img src="https://skillicons.dev/icons?i=docker" height="48" />
+
+**GitLab CI/CD**
+
+<img src="https://skillicons.dev/icons?i=gitlab" height="48" />
+
+`Containerization` · `Docker Images` · `Docker Containers` · `CI/CD Pipelines` · `Automation`
 
 </div>
 
