@@ -12,8 +12,6 @@
 
 Интересуюсь устройством Linux-систем, настройкой серверов, сетевой инфраструктурой, мониторингом и автоматизацией.
 
-
-
 ## 🐧 Основной стек
 
 <div align="center">
@@ -68,9 +66,9 @@
 
 `Web Server` · `Reverse Proxy` · `HTTP` · `Access Logs`
 
-**Apache**
+**Apache HTTP Server**
 
-<img src="https://skillicons.dev/icons?i=apache" height="48" />
+<img src="https://cdn.simpleicons.org/apache/D22128" height="48" alt="Apache HTTP Server" />
 
 `Apache HTTP Server` · `Web Server Configuration`
 
