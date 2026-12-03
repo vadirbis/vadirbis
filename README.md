@@ -1,188 +1,120 @@
-# 👋 Привет! Я Вадим 🐧
+# 👋 Привет! Я Вадим
 
-### Linux System Administration
+<div align="center">
 
-Изучаю системное администрирование Linux в **Школе 21**.
+### Linux System Administration 🐧
 
-Интересуюсь устройством Linux-систем, администрированием серверов, сетевыми технологиями, мониторингом, базами данных, автоматизацией и разработкой.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Linux+System+Administration;Server+Infrastructure;Networking+%26+Monitoring;Automation+with+Bash+%26+Python" alt="Typing SVG" />
 
-## 🧑‍💻 Обо мне
+</div>
 
-- 🎓 Обучаюсь в **Школе 21**
-- 🐧 Изучаю **Linux System Administration**
-- 🛠️ Практикуюсь в настройке и администрировании Linux-серверов
-- 🌐 Изучаю сетевые технологии и настройку сетевой инфраструктуры
-- 📊 Осваиваю инструменты мониторинга и анализа систем
-- 🗄️ Работаю с **PostgreSQL**
-- 🐍 Изучаю программирование на **Python**
-- 🌐 Практикуюсь в разработке веб-приложений на **Flask**
-- 🎮 Интересуюсь инди-разработкой — **Studio Irbis**
+Изучаю **Linux System Administration** в Школе 21 и развиваюсь в направлении системного администрирования.
+
+Интересуюсь устройством Linux-систем, настройкой серверов, сетевой инфраструктурой, мониторингом и автоматизацией.
+
+Использую GitHub для документирования обучения, лабораторных работ и практических проектов.
 
 ---
 
-## 🛠️ Технологии и инструменты
+## 🐧 Основной стек
 
-### 🖥️ Операционные системы и виртуализация
+<div align="center">
 
-- Ubuntu Server 24.04 LTS
-- VirtualBox
+### Operating Systems
 
-### 🐧 Linux Administration
+<img src="https://skillicons.dev/icons?i=linux,ubuntu" />
 
-- Linux CLI
-- Bash, Shell Scripting
-- APT
-- systemd, systemctl
-- Users, Groups & Permissions
-- sudo
-- cron
+**Ubuntu Server 24.04 LTS · VirtualBox · Linux CLI**
 
-### 🌐 Networking
+### Linux Administration
 
-- TCP/IP, IPv4, Subnetting
-- DHCP, DNS, ICMP
-- Static Routing
-- IP Forwarding
-- NAT (SNAT / DNAT)
-- SSH Tunneling
-- TCP Port Forwarding
+<img src="https://skillicons.dev/icons?i=bash" />
 
-### 🔧 Сетевые инструменты
+`Bash` · `APT` · `systemd` · `Users & Groups` · `Permissions` · `sudo` · `cron`
 
-- ip, ipcalc, Netplan
-- ping, traceroute, tcpdump
-- iperf3, nmap, netstat
-- iptables, dhclient
-- isc-dhcp-server
+### Networking
 
-### ⚙️ Сетевые и серверные службы
+<img src="https://skillicons.dev/icons?i=linux" />
 
-- OpenSSH
-- Apache HTTP Server
-- Nginx
+`TCP/IP` · `IPv4` · `Subnetting` · `DHCP` · `DNS` · `Routing` · `NAT` · `SSH`
 
-### 📊 Monitoring & Observability
+### Network Tools
 
-- Prometheus
-- Grafana
-- Node Exporter
-- PromQL
-- Recording Rules
-- Grafana Dashboards
-- Bash Script for Custom Metrics
+`ip` · `ipcalc` · `Netplan` · `ping` · `traceroute` · `tcpdump` · `iperf3` · `nmap` · `iptables`
 
-### 📋 Анализ логов
+### Server Services
 
-- GoAccess
-- Nginx Access Logs
-- AWK Log Parsing
-- Log Filtering & Sorting
+<img src="https://skillicons.dev/icons?i=nginx,apache" />
 
-### 💻 Мониторинг системы и файловые системы
+`OpenSSH` · `Nginx` · `Apache` · `DHCP Server`
 
-- top, htop, ps
-- df, du, ncdu
-- dmesg, system logs
-- System Information Collection
-- CPU, RAM & Disk Usage Analysis
-- Filesystem Analysis
-- File and Directory Statistics
-- MD5 Checksums
+### Monitoring & Observability
 
-### 🗄️ Databases & SQL
+<img src="https://skillicons.dev/icons?i=prometheus,grafana" />
 
-- PostgreSQL
-- SQL, PL/pgSQL
-- Relational Data Model
-- SELECT, WHERE, ORDER BY
-- JOINs (INNER, LEFT, RIGHT, FULL, CROSS, NATURAL)
-- Subqueries and CTEs
-- Set Operations (UNION, INTERSECT, EXCEPT)
-- Aggregate Functions (COUNT, AVG, MIN, MAX)
-- GROUP BY, HAVING
-- INSERT, UPDATE, DELETE
-- Views & Materialized Views
-- Indexes (B-tree, Functional, Composite, Unique, Partial)
-- EXPLAIN ANALYZE
-- Constraints (PRIMARY KEY, FOREIGN KEY, CHECK, NOT NULL)
-- Sequences
-- SQL & PL/pgSQL Functions
-- Database Triggers
-- Data Auditing
-- Transactions and ACID
-- Transaction Isolation Levels
-- Concurrency and Deadlocks
-- psql
+`Prometheus` · `Grafana` · `Node Exporter` · `PromQL` · `Recording Rules` · `Dashboards` · `Custom Metrics`
 
-### 🐍 Python
+### Logs & System Analysis
 
-- Python Fundamentals
-- Variables and Data Types
-- Conditional Statements and Loops
-- Functions
-- Lists, Tuples, Sets and Dictionaries
-- String Processing
-- File Handling
-- JSON Processing
-- Exception Handling
-- Object-Oriented Programming (OOP)
-- Procedural Programming
-- Functional Programming
-- Multiparadigm Programming
-- Basic Algorithms
-- Matrix Operations
-- Dynamic Programming
-- Data Processing
-- Flask
-- Web Application Development
-- REST API
-- MVC Architecture
-- Layered Application Architecture
-- Dependency Injection
-- Repository Pattern
-- Minimax Algorithm
+`GoAccess` · `Nginx Access Logs` · `journalctl` · `dmesg` · `AWK` · `grep` · `sed`
 
-### ⚡ Concurrency & Asynchronous Programming
+`top` · `htop` · `ps` · `df` · `du` · `ncdu` · `CPU / RAM / Disk Analysis` · `MD5 Checksums`
 
-- Multiprocessing
-- Process Management
-- Inter-Process Communication (IPC)
-- Shared State and Queues
-- Asynchronous Programming
-- asyncio
-- async / await
-- Concurrent HTTP Requests
-- aiohttp
-- aiofiles
+### Databases
 
-### 🌐 Web Technologies
+<img src="https://skillicons.dev/icons?i=postgresql" />
 
-- HTML
-- CSS
-- JavaScript
-- Flask Templates
-- JSON API
+`PostgreSQL` · `SQL` · `PL/pgSQL` · `JOINs` · `CTE` · `Indexes` · `Views` · `Transactions` · `Triggers` · `EXPLAIN ANALYZE`
 
-### 🔍 Утилиты и обработка текста
-
-- find, awk, sed, grep
-- sort, head, wc
-- md5sum, bc
-- curl
-- journalctl
-- stress
-
-### 🚀 В процессе изучения
-
-- Docker
-- CI/CD
+</div>
 
 ---
 
-*Изучаю, практикуюсь и постепенно углубляю знания в Linux и системном администрировании.* 🐧
+## 🛠 Дополнительные технологии
+
+Также изучаю и применяю в учебных проектах:
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,flask,html,css,js,git,docker" />
+
+</div>
+
+- **Python:** OOP, procedural and functional programming, algorithms, multiprocessing, asyncio.
+- **Backend:** Flask, REST API, MVC, layered architecture, Dependency Injection, Repository Pattern.
+- **Web:** HTML, CSS, JavaScript, JSON.
+- **Tools:** Git, GitHub, curl, find, awk, sed, grep, sort.
 
 ---
 
-## 📬 Контакты
+## 🚀 Сейчас изучаю
 
-- Telegram: [@vadirbis](https://t.me/vadirbis)
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=docker,gitlab" />
+
+**Docker · Containerization · CI/CD · Automation**
+
+</div>
+
+Продолжаю углублять знания Linux, развивать навыки администрирования серверов и работать над практическими проектами.
+
+---
+
+## 📫 Контакты
+
+<div align="center">
+
+[![Telegram](https://img.shields.io/badge/Telegram-@vadirbis-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/vadirbis)
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1500&color=58A6FF&center=true&vCenter=true&width=500&lines=Learn.+Practice.+Build.+Improve." alt="Learn Practice Build Improve" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=100&section=footer" width="100%" alt="Animated footer" />
+
+</div>
