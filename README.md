@@ -28,7 +28,7 @@ VirtualBox
 
 Linux Administration
 
-Linux CLI, Bash
+Linux CLI, Bash, Shell Scripting
 
 APT, systemd, systemctl
 
@@ -66,13 +66,31 @@ OpenSSH
 
 Apache HTTP Server
 
-System Monitoring
+System Monitoring & Filesystem
 
 top, htop, ps
 
 df, du, ncdu
 
 dmesg, system logs
+
+System Information Collection
+
+RAM & Disk Usage Analysis
+
+Filesystem Analysis
+
+File and Directory Statistics
+
+MD5 Checksums
+
+Utilities & Text Processing
+
+find, awk, sed, grep
+
+sort, head, wc
+
+md5sum, bc
 
 📫 Контакты
 
