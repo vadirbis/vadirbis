@@ -16,19 +16,13 @@
 
 ## 🐧 Основной стек
 
-<div align="center">
-
 ### Operating Systems
 
 **Linux**
 
-<img src="https://skillicons.dev/icons?i=linux" height="48" />
-
 `Linux CLI` · `Processes` · `File System` · `Users & Groups` · `Permissions`
 
 **Ubuntu Server**
-
-<img src="https://skillicons.dev/icons?i=ubuntu" height="48" />
 
 `Ubuntu Server 24.04 LTS` · `APT` · `Package Management`
 
@@ -41,8 +35,6 @@
 ### Linux Administration
 
 **Bash**
-
-<img src="https://skillicons.dev/icons?i=bash" height="48" />
 
 `Shell Scripting` · `Automation` · `systemd` · `sudo` · `cron` · `Environment Variables`
 
@@ -64,13 +56,9 @@
 
 **Nginx**
 
-<img src="https://skillicons.dev/icons?i=nginx" height="48" />
-
 `Web Server` · `Reverse Proxy` · `HTTP` · `Access Logs`
 
 **Apache HTTP Server**
-
-<img src="https://cdn.simpleicons.org/apache/D22128" height="48" alt="Apache HTTP Server" />
 
 `Apache HTTP Server` · `Web Server Configuration`
 
@@ -80,13 +68,9 @@
 
 **Prometheus**
 
-<img src="https://skillicons.dev/icons?i=prometheus" height="48" />
-
 `Metrics Collection` · `PromQL` · `Recording Rules` · `Node Exporter` · `Custom Metrics`
 
 **Grafana**
-
-<img src="https://skillicons.dev/icons?i=grafana" height="48" />
 
 `Dashboards` · `Metrics Visualization` · `Monitoring`
 
@@ -112,37 +96,13 @@
 
 **PostgreSQL**
 
-<img src="https://skillicons.dev/icons?i=postgresql" height="48" />
-
 `SQL` · `PL/pgSQL` · `JOINs` · `Subqueries` · `CTE` · `Views` · `Indexes` · `Transactions` · `Triggers` · `EXPLAIN ANALYZE` · `Concurrency`
-
-</div>
 
 ---
 
 ## 🛠 Дополнительные технологии
 
 Технологии и инструменты, с которыми работаю в рамках учебных проектов.
-
-<div align="center">
-
-**Python**
-
-<img src="https://skillicons.dev/icons?i=python" height="42" />
-
-**Flask**
-
-<img src="https://skillicons.dev/icons?i=flask" height="42" />
-
-**HTML · CSS · JavaScript**
-
-<img src="https://skillicons.dev/icons?i=html,css,js" height="42" />
-
-**GitLab · Git Bash**
-
-<img src="https://skillicons.dev/icons?i=gitlab,bash" height="42" />
-
-</div>
 
 - **Python:** OOP, procedural and functional programming, algorithms, multiprocessing, asyncio.
 - **Backend:** Flask, REST API, MVC, layered architecture, Dependency Injection, Repository Pattern.
@@ -154,21 +114,13 @@
 
 ## 🚀 Сейчас изучаю
 
-<div align="center">
-
-**Docker & Containerization**
-
-<img src="https://skillicons.dev/icons?i=docker" height="48" />
+### Docker & Containerization
 
 `Docker Images` · `Containers` · `Volumes` · `Networks` · `Docker Compose`
 
-<br/>
-
-**CI/CD & Automation**
+### CI/CD & Automation
 
 `Continuous Integration` · `Continuous Delivery` · `Build Pipelines` · `Automated Testing` · `Deployment Automation`
-
-</div>
 
 Продолжаю углублять знания Linux, изучать инструменты контейнеризации и автоматизации процессов разработки.
 
@@ -178,16 +130,18 @@
 
 <div align="center">
 
-[![Telegram](https://img.shields.io/badge/Telegram-@vadirbis-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/vadirbis)
+[Telegram: @vadirbis](https://t.me/vadirbis)
 
 </div>
 
 ---
 
-<div align="center">
+## 🙏 Благодарности
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1500&color=58A6FF&center=true&vCenter=true&width=500&lines=Learn.+Practice.+Build.+Improve." alt="Learn Practice Build Improve" />
+Для анимированного текста в профиле используется открытый проект:
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=100&section=footer" width="100%" alt="Animated footer" />
+- **[DenverCoder1](https://github.com/DenverCoder1)** — автор [Readme Typing SVG](https://github.com/DenverCoder1/readme-typing-svg). Благодарю за создание инструмента, который помогает сделать GitHub README более выразительным.
 
-</div>
+*Readme Typing SVG распространяется по лицензии MIT.*
+
+Все права на сторонние проекты принадлежат их соответствующим авторам и правообладателям.
