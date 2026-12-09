@@ -2,9 +2,9 @@
 
 <div align="center">
 
-### Linux System Administration 🐧
+## Linux System Administration
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Linux+System+Administration;Server+Infrastructure;Networking+%26+Monitoring;Automation+with+Bash+%26+Python" alt="Typing SVG" />
+**Server Infrastructure · Networking · Monitoring · Automation**
 
 </div>
 
@@ -133,15 +133,3 @@
 [Telegram: @vadirbis](https://t.me/vadirbis)
 
 </div>
-
----
-
-## 🙏 Благодарности
-
-Для анимированного текста в профиле используется открытый проект:
-
-- **[DenverCoder1](https://github.com/DenverCoder1)** — автор [Readme Typing SVG](https://github.com/DenverCoder1/readme-typing-svg). Благодарю за создание инструмента, который помогает сделать GitHub README более выразительным.
-
-*Readme Typing SVG распространяется по лицензии MIT.*
-
-Все права на сторонние проекты принадлежат их соответствующим авторам и правообладателям.
