@@ -10,6 +10,20 @@
 
 ---
 
+## ⭐ Мой основной проект
+
+### [Savanna Story: Bapoto's Beginning](https://github.com/vadirbis/savanna-story-bapotos-beginning-infrastructure)
+
+Самостоятельно спроектированная и реализованная DevOps-инфраструктура на базе веб-версии моего коммерческого игрового проекта **Savanna Story: Diamond Edition**.
+
+**Linux · Ubuntu Server · Networking · Nginx · Apache · PostgreSQL · Bash · Python · Docker · Prometheus · Grafana · GitHub Actions**
+
+- [GitHub — инфраструктура и документация](https://github.com/vadirbis/savanna-story-bapotos-beginning-infrastructure)
+- [Веб-версия игры](https://vadirbis.github.io/savanna-story-bapotos-beginning-infrastructure/)
+- [Видеопрезентация проекта](https://youtu.be/vUpDOHWfz3U)
+
+---
+
 ## Технологический стек
 
 ### Linux и инфраструктура
