@@ -1,135 +1,137 @@
-# 👋 Привет! Я Вадим
+# Привет! Я Вадим (Irbis)
 
-<div align="center">
+### Изучаю DevOps · Школа 21
 
-## Linux System Administration
+Изучаю Linux, системное администрирование, компьютерные сети, автоматизацию и инструменты DevOps.
 
-**Server Infrastructure · Networking · Monitoring · Automation**
+Теорию закрепляю на практике: в качестве основы использую собственный коммерческий игровой проект **Savanna Story: Diamond Edition**. На его базе самостоятельно спроектировал и реализовал учебную DevOps-инфраструктуру для веб-версии игры **Savanna Story: Bapoto's Beginning**, последовательно осваивая инструменты и подходы к эксплуатации IT-систем.
 
-</div>
-
-Изучаю **Linux System Administration** в Школе 21 и развиваюсь в направлении системного администрирования.
-
-Интересуюсь устройством Linux-систем, настройкой серверов, сетевой инфраструктурой, мониторингом и автоматизацией.
+Для меня это возможность изучать технологии не изолированно, а применять их в контексте собственного реального проекта.
 
 ---
 
-## 🐧 Основной стек
+## Технологический стек
 
-### Operating Systems
+### Linux и инфраструктура
 
-**Linux**
+- Linux
+- Ubuntu Server 24.04 LTS
+- VirtualBox
+- Управление пользователями, группами и правами доступа
+- Работа с процессами, файловой системой, дисками и памятью
+- APT, systemd
 
-`Linux CLI` · `Processes` · `File System` · `Users & Groups` · `Permissions`
+### Сети и безопасность
 
-**Ubuntu Server**
+- TCP/IP, IPv4, подсети
+- DHCP, DNS, ICMP
+- Netplan
+- OpenSSH, SSH-ключи Ed25519
+- SCP, SSH-туннели
+- UFW, iptables, nftables
+- Управление сетевым доступом и правами привилегий
 
-`Ubuntu Server 24.04 LTS` · `APT` · `Package Management`
+### Web-серверы
 
-**Virtualization**
+- Nginx
+- Apache HTTP Server
+- HTTP и коды ответов
+- Access Logs, Error Logs
+- GoAccess
+- Reverse Proxy
 
-`VirtualBox` · `Virtual Machines` · `Virtual Networking`
+### Автоматизация и скриптинг
 
----
+- Bash
+- Python
+- cron
+- systemd timers
+- Автоматизация развёртывания
+- Health Checks
+- Обработка системных журналов
 
-### Linux Administration
+### Мониторинг
 
-**Bash**
+- Prometheus
+- Node Exporter
+- Grafana
+- PromQL
+- Сбор системных метрик
+- Мониторинговые дашборды
 
-`Shell Scripting` · `Automation` · `systemd` · `sudo` · `cron` · `Environment Variables`
+### Базы данных и резервное копирование
 
----
+- PostgreSQL
+- SQL
+- Роли и права доступа
+- pg_hba.conf
+- Views
+- pg_dump, pg_restore
+- Backup & Restore
 
-### Networking & Network Services
+### Контейнеризация
 
-**Network Fundamentals**
+- Docker Engine
+- Docker Images и Containers
+- Docker Compose
+- Создание собственных Docker-образов
+- Развёртывание Nginx в контейнере
 
-`TCP/IP` · `IPv4` · `Subnetting` · `DHCP` · `DNS` · `ICMP` · `Static Routing` · `IP Forwarding` · `NAT` · `SSH Tunneling` · `TCP Port Forwarding`
+### Git и CI/CD
 
-**Network Tools**
-
-`ip` · `ipcalc` · `Netplan` · `ping` · `traceroute` · `tcpdump` · `iperf3` · `nmap` · `netstat` · `iptables` · `dhclient`
-
-**OpenSSH**
-
-`SSH` · `Remote Access` · `SSH Authentication` · `Secure Connections`
-
-**Nginx**
-
-`Web Server` · `Reverse Proxy` · `HTTP` · `Access Logs`
-
-**Apache HTTP Server**
-
-`Apache HTTP Server` · `Web Server Configuration`
-
----
-
-### Monitoring & Observability
-
-**Prometheus**
-
-`Metrics Collection` · `PromQL` · `Recording Rules` · `Node Exporter` · `Custom Metrics`
-
-**Grafana**
-
-`Dashboards` · `Metrics Visualization` · `Monitoring`
-
----
-
-### Logs & System Analysis
-
-**Log Analysis**
-
-`GoAccess` · `Nginx Access Logs` · `journalctl` · `dmesg` · `AWK` · `grep` · `sed`
-
-**System Monitoring**
-
-`top` · `htop` · `ps` · `df` · `du` · `ncdu`
-
-**System Diagnostics**
-
-`CPU / RAM / Disk Usage Analysis` · `Filesystem Analysis` · `System Information Collection` · `File Statistics` · `MD5 Checksums`
-
----
-
-### Databases & SQL
-
-**PostgreSQL**
-
-`SQL` · `PL/pgSQL` · `JOINs` · `Subqueries` · `CTE` · `Views` · `Indexes` · `Transactions` · `Triggers` · `EXPLAIN ANALYZE` · `Concurrency`
+- Git
+- GitHub
+- GitHub Actions
+- GitHub Pages
+- CI/CD workflows
+- Автоматическая публикация приложения
 
 ---
 
-## 🛠 Дополнительные технологии
+## Практическое применение
 
-Технологии и инструменты, с которыми работаю в рамках учебных проектов.
+### Savanna Story: Bapoto's Beginning
 
-- **Python:** OOP, procedural and functional programming, algorithms, multiprocessing, asyncio.
-- **Backend:** Flask, REST API, MVC, layered architecture, Dependency Injection, Repository Pattern.
-- **Web:** HTML, CSS, JavaScript, JSON.
-- **Version Control:** GitLab, Git Bash.
-- **Command-line Tools:** `curl` · `find` · `awk` · `sed` · `grep` · `sort` · `head` · `wc` · `bc`
+Веб-версия моего коммерческого игрового проекта **Savanna Story: Diamond Edition** и основа для самостоятельного практического DevOps-проекта.
+
+Вокруг веб-версии игры самостоятельно спроектировал и реализовал отдельную инфраструктурную лабораторию, применив изученные технологии и инструменты.
+
+В рамках работы были реализованы:
+
+- Две виртуальные машины Ubuntu Server.
+- Настройка сетевого взаимодействия, SSH и межсетевого экрана.
+- Развёртывание Nginx и Apache.
+- Настройка PostgreSQL и сбор эксплуатационной статистики.
+- Автоматизация с помощью Bash, Python, cron и systemd timers.
+- Мониторинг инфраструктуры с Prometheus, Node Exporter и Grafana.
+- Резервное копирование и проверка восстановления базы данных.
+- Контейнеризация с Docker и Docker Compose.
+- Настройка CI/CD с GitHub Actions.
+- Публикация веб-версии проекта через GitHub Pages.
+- Диагностика, проверка и документирование эксплуатационных инцидентов.
+
+**Результат:** реализованная инфраструктура, опубликованная веб-версия игры и техническая документация, отражающая весь процесс работы.
+
+**Материалы проекта:**
+
+- [GitHub — инфраструктура и документация](https://github.com/vadirbis/savanna-story-bapotos-beginning-infrastructure)
+- [Веб-версия игры](https://vadirbis.github.io/savanna-story-bapotos-beginning-infrastructure/)
+- [Видеопрезентация проекта](https://youtu.be/vUpDOHWfz3U)
 
 ---
 
-## 🚀 Сейчас изучаю
+## Обучение и развитие
 
-### Docker & Containerization
+Сейчас сосредоточен на изучении DevOps в Школе 21 и самостоятельной практической работе.
 
-`Docker Images` · `Containers` · `Volumes` · `Networks` · `Docker Compose`
+Мой подход — разбираться в технологиях последовательно, проверять их работу на практике, разбирать возникающие проблемы и документировать полученные результаты.
 
-### CI/CD & Automation
-
-`Continuous Integration` · `Continuous Delivery` · `Build Pipelines` · `Automated Testing` · `Deployment Automation`
-
-Продолжаю углублять знания Linux, изучать инструменты контейнеризации и автоматизации процессов разработки.
+Продолжаю изучать Linux, сети, контейнеризацию, мониторинг, автоматизацию и CI/CD, расширяя техническую базу на собственных проектах.
 
 ---
 
-## 📫 Контакты
+## Контакты
 
-<div align="center">
-
-[Telegram: @vadirbis](https://t.me/vadirbis)
-
-</div>
+- [Telegram](https://t.me/vadirbis)
+- [Instagram](https://www.instagram.com/vadim_bure_musin?jplx=MWh1bjhzNnB1c3hjNQ%3D%3D)
+- [GitHub](https://github.com/vadirbis)
