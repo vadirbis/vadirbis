@@ -16,7 +16,7 @@
 
 Самостоятельно спроектированная и реализованная DevOps-инфраструктура на базе веб-версии моего коммерческого игрового проекта **Savanna Story: Diamond Edition**.
 
-**Linux · Ubuntu Server · Networking · Nginx · Apache · PostgreSQL · Bash · Python · Docker · Prometheus · Grafana · GitHub Actions**
+**Ubuntu Server 24.04 · VirtualBox · Linux Administration · TCP/IP · IPv4 · Netplan · OpenSSH · SSH · UFW · iptables · nftables · Nginx · Apache · HTTP · PostgreSQL · SQL · Bash · Python · cron · systemd · journalctl · GoAccess · grep · awk · sed · Node Exporter · Prometheus · Grafana · Git · Docker · Docker Compose · GitHub Pages · GitHub Actions · Ren'Py 8.5.3**
 
 - [GitHub — инфраструктура и документация](https://github.com/vadirbis/savanna-story-bapotos-beginning-infrastructure)
 - [Веб-версия игры](https://vadirbis.github.io/savanna-story-bapotos-beginning-infrastructure/)
