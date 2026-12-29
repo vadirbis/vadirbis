@@ -4,7 +4,7 @@
 
 Изучаю Linux, системное администрирование, компьютерные сети, автоматизацию и инструменты DevOps.
 
-Для практического применения знаний использовал собственный коммерческий игровой проект **Savanna Story: Diamond Edition**. На базе его веб-версии — **Savanna Story: Bapoto's Beginning** — самостоятельно спроектировал и реализовал отдельную DevOps-инфраструктуру в рамках личного pet-проекта.
+Для практического применения знаний использовал собственный коммерческий игровой проект [**Savanna Story: Diamond Edition**](https://store.steampowered.com/app/2666490/). На базе его веб-версии — **Savanna Story: Bapoto's Beginning** — самостоятельно спроектировал и реализовал отдельную DevOps-инфраструктуру в рамках личного pet-проекта.
 
 Это позволило применить изучаемые технологии в реальном контексте собственного продукта: от настройки серверов и сетей до контейнеризации, мониторинга и CI/CD.
 
@@ -14,7 +14,7 @@
 
 ### [Savanna Story: Bapoto's Beginning](https://github.com/vadirbis/savanna-story-bapotos-beginning-infrastructure)
 
-Личный DevOps pet-проект на базе веб-версии моего коммерческого игрового проекта **Savanna Story: Diamond Edition**.
+Личный DevOps pet-проект на базе веб-версии моего коммерческого игрового проекта [**Savanna Story: Diamond Edition — Steam**](https://store.steampowered.com/app/2666490/).
 
 Самостоятельно спроектировал и реализовал инфраструктуру, охватывающую администрирование Linux, сетевую безопасность, веб-серверы, базы данных, автоматизацию, мониторинг, контейнеризацию и CI/CD.
 
@@ -26,6 +26,7 @@ Ubuntu Server 24.04 · VirtualBox · Ren'Py 8.5.3 · Linux Administration · TCP
 
 - [GitHub — инфраструктура и документация](https://github.com/vadirbis/savanna-story-bapotos-beginning-infrastructure)
 - [Веб-версия игры](https://vadirbis.github.io/savanna-story-bapotos-beginning-infrastructure/)
+- [Savanna Story: Diamond Edition — Steam](https://store.steampowered.com/app/2666490/)
 - [Видеопрезентация проекта](https://youtu.be/vUpDOHWfz3U)
 
 ---
