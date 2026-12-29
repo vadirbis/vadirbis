@@ -10,7 +10,7 @@
 
 ---
 
-## ⭐ Мой основной проект
+##  Мой основной проект
 
 ### [Savanna Story: Bapoto's Beginning](https://github.com/vadirbis/savanna-story-bapotos-beginning-infrastructure)
 
